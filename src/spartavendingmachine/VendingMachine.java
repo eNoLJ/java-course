@@ -1,13 +1,11 @@
 package spartavendingmachine;
 
-import java.util.HashMap;
-import java.util.InputMismatchException;
 import java.util.Map;
 import java.util.Scanner;
 
 public class VendingMachine {
 
-    private final Map<String, Integer>  menus = Map.of(
+    private final Map<String, Integer> menus = Map.of(
             "사이다", 1700,
             "콜라", 1900,
             "식혜", 2500,
